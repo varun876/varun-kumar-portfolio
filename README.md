@@ -8,8 +8,8 @@ Open `index.html` in a browser. The page uses plain HTML, CSS, and JavaScript; G
 
 ## Personalization to finish
 
-- Replace the LinkedIn link in `index.html` with Varun's profile URL.
-- Add a professional email address and location if desired.
+- Add Varun's LinkedIn profile URL if desired.
+- Add a location or specific tools, projects, and verified credentials as they become available.
 - Add specific tools, projects, and verified credentials as they become available.
 
 Training is described as training, not as earned Cisco certifications.
